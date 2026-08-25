@@ -1,0 +1,7 @@
+.DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.opencode/node_modules/
+.claude/settings.local.json
+HANDOFF.md
+*.local.*

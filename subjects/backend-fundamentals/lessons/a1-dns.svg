@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560">
+  <style>
+    .box { fill: #f5f7fa; stroke: #3b5bdb; stroke-width: 2; rx: 8; }
+    .cache { fill: #fff9db; stroke: #f59f00; stroke-width: 2; }
+    .root { fill: #eef3ff; stroke: #1c3faa; stroke-width: 2; }
+    text { font-family: -apple-system, Helvetica, sans-serif; font-size: 14px; fill: #1a202c; }
+    .title { font-size: 18px; font-weight: bold; }
+    .lbl { font-size: 12px; fill: #555; }
+    .num { font-weight: bold; fill: #c92a2a; }
+    line { stroke: #888; stroke-width: 1.5; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <text x="20" y="30" class="title">DNS: google.com &#8594; 142.250.74.46</text>
+
+  <!-- browser -->
+  <rect x="40" y="70" width="150" height="50" class="box cache"/>
+  <text x="115" y="100" text-anchor="middle">Browser</text>
+  <text x="115" y="114" text-anchor="middle" class="lbl">(checks its cache 1st)</text>
+
+  <!-- OS resolver -->
+  <rect x="280" y="70" width="170" height="50" class="box cache"/>
+  <text x="365" y="100" text-anchor="middle">OS resolver</text>
+  <text x="365" y="114" text-anchor="middle" class="lbl">(8.8.8.8 / router, caches)</text>
+
+  <!-- root -->
+  <rect x="550" y="60" width="160" height="44" class="box root"/>
+  <text x="630" y="87" text-anchor="middle">Root server</text>
+  <text x="630" y="99" text-anchor="middle" class="lbl">knows all .com servers</text>
+
+  <!-- TLD -->
+  <rect x="550" y="180" width="160" height="44" class="box"/>
+  <text x="630" y="207" text-anchor="middle">.com TLD server</text>
+  <text x="630" y="219" text-anchor="middle" class="lbl">knows google.com NS</text>
+
+  <!-- authoritative -->
+  <rect x="550" y="300" width="160" height="52" class="box"/>
+  <text x="630" y="321" text-anchor="middle">Authoritative NS</text>
+  <text x="630" y="337" text-anchor="middle" class="lbl">for google.com</text>
+  <text x="630" y="350" text-anchor="middle" class="lbl">returns the IP + TTL</text>
+
+  <!-- answer back -->
+  <rect x="200" y="420" width="330" height="56" class="box cache"/>
+  <text x="365" y="443" text-anchor="middle">Answer cached with TTL</text>
+  <text x="365" y="461" text-anchor="middle" class="lbl">next request skips the whole chain until TTL ends</text>
+
+  <line x1="190" y1="95" x2="278" y2="95"/><text x="215" y="88" class="num">1</text>
+  <line x1="450" y1="82" x2="548" y2="82"/><text x="480" y="75" class="num">2</text><text x="465" y="105" class="lbl">who is .com?</text>
+  <line x1="630" y1="104" x2="630" y2="178"/><text x="638" y="145" class="num">3</text>
+  <line x1="630" y1="224" x2="630" y2="298"/><text x="638" y="265" class="num">4</text>
+  <line x1="548" y1="340" x2="450" y2="430"/><text x="490" y="380" class="num">5</text><text x="452" y="400" class="lbl">IP + TTL travels back</text>
+  <line x1="198" y1="448" x2="120" y2="122"/><text x="130" y="300" class="num">6</text>
+</svg>
