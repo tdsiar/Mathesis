@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "text",
+      "text": "**DNS: name to IP**\n`todo`",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 100
+    },
+    {
+      "id": "n1",
+      "type": "text",
+      "text": "**TCP + TLS: the connection**\n`todo`",
+      "x": 320,
+      "y": 0,
+      "width": 280,
+      "height": 100
+    },
+    {
+      "id": "n2",
+      "type": "text",
+      "text": "**Race conditions: lost update**\n`todo`",
+      "x": 640,
+      "y": 0,
+      "width": 280,
+      "height": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n0",
+      "toNode": "n1"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n1",
+      "toNode": "n2"
+    }
+  ]
+}

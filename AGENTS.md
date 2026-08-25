@@ -14,7 +14,9 @@ commands and no modes to invoke. The state files decide what happens next.
    - `done`  → skip unless the learner asks
 3. Start the phase in your first reply. One orientation line, then begin.
    Never ask "what do you want to do". Never wait for a command.
-4. Several subjects active → ask which one. That is the only allowed pre-work question.
+4. If `HOME.md` lists due reviews, clear 2–4 of them first (protocol/review.md).
+   Old weak spots before new material.
+5. Several subjects active → ask which one. That is the only allowed pre-work question.
 
 ## Laws (never bend)
 1. **Teach at the edge.** Target the boundary of what the learner almost
@@ -34,6 +36,9 @@ commands and no modes to invoke. The state files decide what happens next.
    aggregation, fact-checking, and artifact generation to subagents. At session
    start it reads only `state.json` and the active phase's protocol file — never
    the whole repo.
+9. **Glossary by default.** Every term above intro level gets a one-line
+   definition inline, anchored to something the learner already knows. Never
+   wait for them to ask.
 
 ## Files
 - `subjects/<name>/state.json` — phase + mastery ledger. Update after every step.

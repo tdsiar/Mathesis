@@ -13,7 +13,8 @@ One node at a time. The loop:
 3. **Quiz** — mandatory. 2–3 questions: at least one recall, at least one transfer.
    Grade against correct answers, not effort.
 4. **Log** — write `quizzes/<node>-<date>.md`: questions, answers, verdict, gaps.
-5. **Update** — state.json: node `todo→done` on pass; append area evidence.
+5. **Update** — state.json: node `todo→done` on pass and set `last: <date>`;
+   append area evidence.
 6. Pass → next node. Fail → reteach the gap differently, re-quiz. Two fails on
    the same gap → split the node smaller in plan.mmd, continue.
 7. All nodes done → set phase `"done"`. Tell the learner what they can do now

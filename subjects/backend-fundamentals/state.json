@@ -1,19 +1,95 @@
 {
   "subject": "backend-fundamentals",
   "phase": "teach",
-  "updated": "2026-08-22",
+  "updated": "2026-08-25",
   "nodes": [
-    { "id": "A1", "title": "DNS: name to IP", "status": "todo" },
-    { "id": "A2", "title": "TCP + TLS: the connection", "status": "todo" },
-    { "id": "B1", "title": "Race conditions: lost update", "status": "todo" }
+    {
+      "id": "A1",
+      "title": "DNS: name to IP",
+      "status": "todo"
+    },
+    {
+      "id": "A2",
+      "title": "TCP + TLS: the connection",
+      "status": "todo"
+    },
+    {
+      "id": "B1",
+      "title": "Race conditions: lost update",
+      "status": "todo"
+    }
   ],
   "areas": {
-    "request-travel": { "status": "shaky", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: could not sequence DNS→TCP→TLS→HTTP" }] },
-    "shared-data": { "status": "unknown", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: senses a race exists, cannot name the lost update" }] },
-    "slow-api": { "status": "unknown", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: blamed traffic only, missed the data layer" }] },
-    "systems-talk": { "status": "shaky", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: reinvented polling, no push techniques" }] },
-    "failure": { "status": "shaky", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: timeouts solid, retry storms absent" }] },
-    "scaling": { "status": "unknown", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: no stateless design vocabulary" }] },
-    "observability": { "status": "unknown", "evidence": [{ "date": "2026-08-21", "kind": "probe", "note": "example: try/catch conflated with monitoring" }] }
-  }
+    "request-travel": {
+      "status": "shaky",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: could not sequence DNS\u2192TCP\u2192TLS\u2192HTTP"
+        }
+      ]
+    },
+    "shared-data": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: senses a race exists, cannot name the lost update"
+        }
+      ]
+    },
+    "slow-api": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: blamed traffic only, missed the data layer"
+        }
+      ]
+    },
+    "systems-talk": {
+      "status": "shaky",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: reinvented polling, no push techniques"
+        }
+      ]
+    },
+    "failure": {
+      "status": "shaky",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: timeouts solid, retry storms absent"
+        }
+      ]
+    },
+    "scaling": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: no stateless design vocabulary"
+        }
+      ]
+    },
+    "observability": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "date": "2026-08-21",
+          "kind": "probe",
+          "note": "example: try/catch conflated with monitoring"
+        }
+      ]
+    }
+  },
+  "anchor": "example \u2014 replace with the real project this subject feeds"
 }
